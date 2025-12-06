@@ -8,7 +8,7 @@ const Footer = () => {
           Made with <Heart className="w-4 h-4 text-gold fill-gold" /> for Dr. Helen Wacera
         </p>
         <p className="mt-2 text-sm text-background/60">
-          © 2024 Celebration Page
+          © 2025 Celebration Page
         </p>
       </div>
     </footer>

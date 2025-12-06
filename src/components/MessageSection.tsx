@@ -40,7 +40,7 @@ const MessageSection = () => {
 
           <div className="scroll-fade-in space-y-6 text-lg md:text-xl text-muted-foreground font-poppins leading-relaxed">
             <p>
-              The world welcomes <span className="text-gold font-semibold">Dr. Helen Wacera</span> — a symbol of dedication, resilience, and excellence.
+              The world welcomes <span className="text-gold font-semibold">Dr. Helen Wacera</span> — a symbol of dedication, resilience and excellence.
             </p>
             <p>
               Your journey has inspired many, and your future as a healer will inspire even more.
