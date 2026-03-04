@@ -12,7 +12,7 @@ const HeroSection = () => {
   const triggerConfetti = () => {
     setIsGlowing(true);
     
-    // Multiple confetti bursts
+    
     const duration = 3000;
     const end = Date.now() + duration;
 
@@ -39,7 +39,7 @@ const HeroSection = () => {
       }
     })();
 
-    // Center burst
+    
     confetti({
       particleCount: 150,
       spread: 100,
@@ -64,7 +64,7 @@ const HeroSection = () => {
         console.log("Share cancelled");
       }
     } else {
-      // Fallback - show share options
+     
       const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(shareData.text + " " + shareData.url)}`;
       window.open(whatsappUrl, "_blank");
     }
