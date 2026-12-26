@@ -1,5 +1,4 @@
 import { Heart } from "lucide-react";
-
 const Footer = () => {
   return (
     <footer className="py-8 bg-navy text-background/80">
@@ -14,5 +13,4 @@ const Footer = () => {
     </footer>
   );
 };
-
 export default Footer;

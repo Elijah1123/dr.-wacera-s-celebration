@@ -3,7 +3,6 @@ import PhotoGallery from "@/components/PhotoGallery";
 import MessageSection from "@/components/MessageSection";
 import AchievementsSection from "@/components/AchievementsSection";
 import Footer from "@/components/Footer";
-
 const Index = () => {
   return (
     <main className="min-h-screen">
@@ -15,5 +14,4 @@ const Index = () => {
     </main>
   );
 };
-
 export default Index;

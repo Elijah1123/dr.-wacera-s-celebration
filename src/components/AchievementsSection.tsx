@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { GraduationCap, Stethoscope, BookOpen, Heart, Star } from "lucide-react";
-
 const achievements = [
   {
     icon: GraduationCap,
@@ -28,10 +27,8 @@ const achievements = [
     description: "Inspiring the next generation",
   },
 ];
-
 const AchievementsSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
-
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -43,13 +40,10 @@ const AchievementsSection = () => {
       },
       { threshold: 0.1 }
     );
-
     const cards = sectionRef.current?.querySelectorAll(".scroll-fade-in");
     cards?.forEach((card) => observer.observe(card));
-
     return () => observer.disconnect();
   }, []);
-
   return (
     <section ref={sectionRef} className="py-20 bg-gradient-hero relative overflow-hidden">
       {/* Background sparkles */}
@@ -66,15 +60,12 @@ const AchievementsSection = () => {
           />
         ))}
       </div>
-
-      <div className="container mx-auto px-4 relative z-10">
         <h2 className="text-4xl md:text-5xl font-playfair font-bold text-center mb-4 text-background">
           Achievements & <span className="text-gradient-gold">Milestones</span>
         </h2>
         <p className="text-background/80 text-center mb-12 font-poppins">
           Celebrating excellence every step of the way
         </p>
-
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {achievements.map((achievement, index) => (
             <div
@@ -100,9 +91,7 @@ const AchievementsSection = () => {
             </div>
           ))}
         </div>
-      </div>
     </section>
   );
 };
-
 export default AchievementsSection;

@@ -4,18 +4,15 @@ import helenMain from "@/assets/helen-main.jpg";
 import helenFamily from "@/assets/helen-family.jpg";
 import helenProfessional from "@/assets/helen-professional.jpg";
 import helenCake from "@/assets/helen-cake.jpg";
-
 const photos = [
   { src: helenMain, alt: "Dr. Helen Wacera in graduation attire" },
   { src: helenFamily, alt: "Dr. Helen with family" },
   { src: helenProfessional, alt: "Dr. Helen in professional attire" },
   { src: helenCake, alt: "Celebration cake" },
 ];
-
 const PhotoGallery = () => {
   const [selectedPhoto, setSelectedPhoto] = useState<string | null>(null);
   const sectionRef = useRef<HTMLElement>(null);
-
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -27,13 +24,10 @@ const PhotoGallery = () => {
       },
       { threshold: 0.1 }
     );
-
     const cards = sectionRef.current?.querySelectorAll(".scroll-fade-in");
     cards?.forEach((card) => observer.observe(card));
-
     return () => observer.disconnect();
   }, []);
-
   return (
     <section ref={sectionRef} className="py-20 bg-muted">
       <div className="container mx-auto px-4">
@@ -43,7 +37,6 @@ const PhotoGallery = () => {
         <p className="text-muted-foreground text-center mb-12 font-poppins">
           Capturing precious moments along the way
         </p>
-
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
           {photos.map((photo, index) => (
             <div
@@ -66,7 +59,6 @@ const PhotoGallery = () => {
           ))}
         </div>
       </div>
-
       {/* Lightbox */}
       {selectedPhoto && (
         <div
@@ -90,5 +82,4 @@ const PhotoGallery = () => {
     </section>
   );
 };
-
 export default PhotoGallery;
